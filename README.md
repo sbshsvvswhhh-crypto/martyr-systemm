@@ -1,1 +1,92 @@
-# martyr-systemm
+# نظام الشهداء - ذاكرة الوفاء 🇵🇸
+
+تطبيق Flutter لتخليد ذكرى الشهداء والأبطال مع نظام إدارة شامل وواجهة مستخدم عربية.
+
+## ✨ المميزات
+
+- 🔐 **نظام مصادقة**: تسجيل دخول وإنشاء حسابات جديدة
+- 👤 **إدارة الملفات الشخصية**: تعديل البيانات ورفع الصور
+- 📱 **واجهة عربية**: تصميم متجاوب يدعم اللغة العربية
+- 🔥 **Firebase Integration**: قاعدة بيانات سحابية ومصادقة
+- 📸 **معالجة الصور**: دعم Base64 وصور الشبكة
+- 🎨 **تصميم حديث**: Material Design مع ألوان مخصصة
+
+## 🚀 التشغيل السريع
+
+### المتطلبات
+- Flutter SDK (3.0.0+)
+- Android Studio / VS Code
+- Firebase Account
+
+### التثبيت
+```bash
+# استنساخ المشروع
+git clone https://github.com/YOUR_USERNAME/martyr-system.git
+cd martyr-system/flutter_app
+
+# تثبيت المكتبات
+flutter pub get
+
+# تشغيل التطبيق
+flutter run
+```
+
+## 🔧 إعداد Firebase
+
+1. إنشاء مشروع Firebase جديد
+2. إضافة تطبيق Android
+3. تحميل `google-services.json`
+4. وضع الملف في `android/app/`
+5. تفعيل Authentication و Firestore
+
+## 📱 لقطات الشاشة
+
+| الصفحة الرئيسية | تسجيل الدخول | إدارة البيانات |
+|---|---|---|
+| ![Home](screenshots/home.png) | ![Login](screenshots/login.png) | ![Management](screenshots/management.png) |
+
+## 🏗️ بنية المشروع
+
+```
+lib/
+├── main.dart              # نقطة البداية
+├── models/               # نماذج البيانات
+├── pages/                # صفحات التطبيق
+├── services/             # خدمات Firebase
+└── widgets/              # مكونات مخصصة
+```
+
+## 🔑 بيانات تجريبية
+
+```
+اسم المستخدم: admin
+كلمة المرور: 123456
+```
+
+## 🛠️ التقنيات المستخدمة
+
+- **Flutter** - إطار العمل الأساسي
+- **Firebase** - قاعدة البيانات والمصادقة
+- **Material Design** - نظام التصميم
+- **Image Picker** - اختيار الصور
+- **Shared Preferences** - التخزين المحلي
+
+## 📄 الترخيص
+
+هذا المشروع مرخص تحت رخصة MIT - راجع ملف [LICENSE](LICENSE) للتفاصيل.
+
+## 🤝 المساهمة
+
+المساهمات مرحب بها! يرجى قراءة [دليل المساهمة](CONTRIBUTING.md) أولاً.
+
+## 📞 التواصل
+
+- **المطور**: [اسمك]
+- **البريد الإلكتروني**: your.email@example.com
+- **GitHub**: [@yourusername](https://github.com/yourusername)
+
+---
+
+<div align="center">
+  <p>صُنع بـ ❤️ لتخليد ذكرى الشهداء</p>
+</div>
